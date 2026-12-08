@@ -8,9 +8,9 @@
 
 ### 5.1 Definition
 
-An Intelligence Package (IPK; proposed optional archive extension `.ipk`) is a versioned distribution and discovery contract describing one or more callable capabilities. It may contain weights, adapters, tools, workflows, skills, UI declarations, references to remote artifacts, or only a signed descriptor for a remotely hosted API. A connected remote package need not download model weights or expose proprietary model internals.
+An Intelligence Package (IPK; proposed optional archive extension `.ipk`) is an independently developed, versioned, and connectable intelligent application built around one or more specialized AI models. It exposes discoverable cognitive capabilities through standardized interfaces and may include tools, user interfaces, workflows, skills, and agentic behaviors.
 
-A model-backed package is the core differentiator. However, the same standard also accommodates tool-only packages so that a specialist can use live data or take authorized actions.
+The IPK distribution and discovery contract describes its callable capabilities and how to connect or run them. An IPK may contain weights or adapters, reference remote artifacts, or consist of a signed descriptor for a remotely hosted model-backed specialist API. A remote IPK need not distribute weights or expose proprietary model internals. Tools, workflows, skills, and UI may support an IPK, but a model-free package is not an IPK.
 
 Package identifiers use reverse-domain names, for example `org.example.transit`. Capability IDs are globally namespaced by package ID, such as `org.example.transit.plan_journey`.
 
@@ -22,13 +22,9 @@ Package versions follow semantic versioning. The package specification version i
 | --- | --- | --- |
 | `model` | Independently trained weights, an adapter, or a hosted specialist binding | Repair diagnosis specialist |
 | `remote` | Signed capability descriptor, schemas, endpoint and authentication metadata | Hosted transport predictor |
-| `tool` | Declarative or sandboxed executable integration | Calendar read/write integration |
-| `workflow` | Declarative multi-step task graph | Weekly commute reliability report |
-| `skill` | Instructions and references, treated as untrusted contextual material | Travel planning procedure |
-| `hybrid` | Model plus tools, workflow, and optional UI | Transport assistant |
-| `ui` | Declarative rendering components using a restricted component catalog | Itinerary card |
+| `hybrid` | Model-backed application with supporting tools, workflows, skills, or UI | Transport assistant |
 
-Types are packaging classifications, not permission categories. Every exposed capability still has its own schema, effects, and authorization policy.
+Types are packaging classifications, not permission categories; each IPK must be built around at least one specialized AI model. Tools, workflows, skills, and UI may be included as supporting components, including as executors of individual capabilities. Every exposed capability still has its own schema, effects, and authorization policy.
 
 ### 5.3 Package layout
 
@@ -319,7 +315,7 @@ The runtime validates and encodes arguments, rejects unauthorized redirects, and
 }
 ```
 
-UI packages use an allowlisted component catalog. They cannot inject arbitrary HTML or scripts, access credentials, or render their own trusted permission prompts. Any actionable UI component must invoke a validated runtime operation and follow the same approval policy as a chat request.
+IPK UI declarations use an allowlisted component catalog. They cannot inject arbitrary HTML or scripts, access credentials, or render their own trusted permission prompts. Any actionable UI component must invoke a validated runtime operation and follow the same approval policy as a chat request.
 
 ### 5.9 Remote package example: hosted specialist
 

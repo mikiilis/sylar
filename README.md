@@ -83,7 +83,7 @@ Planned interaction surfaces include conversational assistance, multi-step tasks
 
 ## Intelligence Packages
 
-An **Intelligence Package (IPK)** describes a callable, versioned capability. It may include trained weights, a LoRA adapter, a remote API descriptor, or supporting tools, workflows and declarative UI. The package contract is independent of where the specialist runs.
+An **Intelligence Package (IPK)** is an independently developed, versioned, connectable application built around one or more specialized AI models. It exposes discoverable cognitive capabilities through standardized interfaces and can include supporting tools, workflows, declarative UI and agentic behavior. Models can run locally or remotely; a hosted specialist need not distribute its weights.
 
 ```text
 repair-specialist.ipk            # Illustrative local/hybrid package

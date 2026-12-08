@@ -16,7 +16,7 @@
 
 **Deliverables:** IPK v0.2 validator, signed curated registry, personal profiles, package connect/install/remove lifecycle, local and remote inference adapters, constrained execution broker, persistent task state, and a basic desktop chat.
 
-Ship three contrasting specialists, for example transport, repair, and weather; at least one local and one independently hosted API. At least one must contain genuinely independently trained weights or an adapter; a collection of prompts alone does not demonstrate the core concept. Weather can initially be a tool-only capability with verified current data.
+Ship three contrasting specialists, for example transport, repair, and weather; at least one local and one independently hosted API. At least one must contain genuinely independently trained weights or an adapter; a collection of prompts alone does not demonstrate the core concept. A weather data tool can initially support a model-backed specialist with verified current data; a tool-only package is not an IPK.
 
 **Exit criterion:** a user connects a previously unknown local or remote package, sees its permissions and capabilities, invokes it automatically through chat, and can disable or remove it. No router retraining is required for the demonstrated installation.
 
