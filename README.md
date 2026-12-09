@@ -36,15 +36,16 @@ You decide which intelligence belongs in your system. The model developer decide
 
 ### Choose what your assistant can help with.
 
-| Your intelligence | Deployment | What it could contribute |
+| Specialist | Deployment | What it could contribute |
 | :--- | :--- | :--- |
-| Transit specialist | Hosted API | Compare routes and predict journey reliability |
-| Repair specialist | Local model | Assess appliance symptoms and repair options |
-| Nature specialist | Self-hosted API | Interpret observations and seasonal patterns |
+| Transit specialist | Remote hosted | Compare routes and predict journey reliability |
+| Repair specialist | Local | Assess appliance symptoms and repair options |
+| Nature specialist | Self-hosted | Interpret observations and seasonal patterns |
 | Research specialist | Hybrid | Analyze sources and synthesize findings |
-| Calendar integration | Authorized tool | Read availability or create approved events |
 
 These are illustrative capabilities, not existing Sylar packages. A composed system is not a new merged neural network: its specialists remain independent and interchangeable where their contracts are compatible.
+
+Specialists can also use supporting tools. For example, a calendar integration could read availability or create an event when the appropriate permissions and approvals are in place. The tool itself is not a standalone IPK.
 
 ## How it works
 
